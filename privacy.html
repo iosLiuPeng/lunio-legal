@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lunio Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; max-width: 760px; margin: 0 auto; padding: 32px 20px 80px; line-height: 1.75; color: #222; background: #fff; }
+  @media (prefers-color-scheme: dark) { body { color: #e8e8e8; background: #111; } a { color: #6cb1ff; } h1, h2, h3 { color: #fafafa; } hr { border-color: #333; } }
+  h1 { font-size: 1.75em; margin-top: 0; }
+  h2 { font-size: 1.25em; margin-top: 2em; border-bottom: 1px solid #eee; padding-bottom: 0.3em; }
+  h3 { font-size: 1.05em; margin-top: 1.6em; }
+  .meta { color: #888; font-size: 0.9em; margin-bottom: 2em; }
+  .lang-switch { text-align: right; margin-bottom: 1em; font-size: 0.9em; }
+  ul { padding-left: 1.4em; }
+  table { border-collapse: collapse; width: 100%; margin: 1em 0; font-size: 0.95em; }
+  th, td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f6f8fa; }
+  @media (prefers-color-scheme: dark) { th { background: #1e1e1e; } th, td { border-color: #333; } }
+  code { font-size: 0.92em; background: #f4f4f4; padding: 1px 5px; border-radius: 3px; }
+  @media (prefers-color-scheme: dark) { code { background: #222; } }
+</style>
+</head>
+<body>
+
+<div class="lang-switch"><a href="terms.html">Terms of Service →</a></div>
+
+<h1>Lunio Privacy Policy</h1>
+<p class="meta">Effective date: April 27, 2026 · Last updated: April 27, 2026</p>
+
+<p>Welcome to Lunio (the "App", "we", "us"). We respect your privacy. This Privacy Policy explains what information we collect when you use the App, how we use and share that information, and the rights you have. Please read this Policy carefully before using the App.</p>
+
+<h2>1. Information We Collect</h2>
+
+<h3>1.1 Information you provide</h3>
+<ul>
+  <li><strong>Account information.</strong> If you choose Sign in with Apple, we receive a unique Apple user identifier and the name and email you authorize Apple to share (you may use Apple's Hide My Email feature).</li>
+  <li><strong>Anonymous use.</strong> You may use the App without signing in. In that case we generate a local anonymous identifier and do not collect identifying information.</li>
+  <li><strong>Profile.</strong> Display name, avatar, and preferences you set in the App.</li>
+  <li><strong>Conversation content.</strong> Text and voice chats with AI characters, favorites, and interaction events.</li>
+</ul>
+
+<h3>1.2 Automatically collected information</h3>
+<ul>
+  <li><strong>Device information:</strong> device model, iOS version, App version, language, and time zone.</li>
+  <li><strong>Usage logs:</strong> access timestamps, feature usage, error and crash diagnostics.</li>
+  <li><strong>Subscription:</strong> StoreKit 2 transaction identifier and subscription status. We do not access your payment card information — payments are handled entirely by Apple.</li>
+</ul>
+
+<h3>1.3 Microphone and Speech Recognition</h3>
+<p>When you use voice input, the App will request microphone access. Speech recognition is performed via Apple's Speech framework; depending on your device, language, and system settings, recognition may run on-device or on Apple's servers. See <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a>. We receive only the text transcript and do not store the raw audio.</p>
+
+<h2>2. How We Use Information</h2>
+<ul>
+  <li>To operate and maintain core features (accounts, conversations, relationship system, subscriptions);</li>
+  <li>To forward your messages to AI providers for response generation;</li>
+  <li>To detect prohibited content and emotional crisis signals so we can offer supportive responses;</li>
+  <li>To analyze and improve the product and fix issues;</li>
+  <li>To process subscriptions, billing, and refunds;</li>
+  <li>To comply with legal obligations and prevent fraud or abuse.</li>
+</ul>
+
+<h2>3. Third-Party Services and Data Sharing</h2>
+<p>We share data only to the minimum extent necessary, with the following providers:</p>
+
+<table>
+  <tr><th>Service</th><th>Purpose</th><th>Data shared</th><th>Their policy</th></tr>
+  <tr>
+    <td>Apple (Sign in with Apple, StoreKit, Speech, Push)</td>
+    <td>Authentication, payment, speech recognition, notifications</td>
+    <td>Apple ID identifier, subscription transactions, device token, (potentially) audio</td>
+    <td><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">apple.com/legal/privacy</a></td>
+  </tr>
+  <tr>
+    <td>Supabase</td>
+    <td>Database, storage, realtime sync, edge functions</td>
+    <td>Profile, conversation history, relationship data, device metadata</td>
+    <td><a href="https://supabase.com/privacy" target="_blank" rel="noopener">supabase.com/privacy</a></td>
+  </tr>
+  <tr>
+    <td>LLM providers (Anthropic Claude, OpenAI GPT)</td>
+    <td>Generate AI character replies</td>
+    <td>Conversation context required for the current turn, character configuration</td>
+    <td><a href="https://www.anthropic.com/privacy" target="_blank" rel="noopener">anthropic.com/privacy</a> · <a href="https://openai.com/policies/privacy-policy" target="_blank" rel="noopener">openai.com/privacy</a></td>
+  </tr>
+</table>
+
+<p>We do not sell or rent your personal information to third parties for advertising or marketing purposes.</p>
+
+<h2>4. Data Storage and Security</h2>
+<ul>
+  <li>Core data is stored in databases hosted by Supabase, transmitted over TLS, and protected by row-level security (RLS) policies.</li>
+  <li>Local caches (including the SwiftData store) reside on your device under iOS sandbox protection.</li>
+  <li>Sensitive credentials such as auth tokens are stored in iOS Keychain.</li>
+  <li>We adopt industry-standard technical and organizational measures, but no transmission over the internet or storage system can be guaranteed 100% secure.</li>
+</ul>
+
+<h2>5. Data Retention</h2>
+<p>While your account is active, we retain your profile, conversations, and relationship data to maintain service continuity. After you delete your account, related personal data will be removed from production databases within a reasonable period (typically no more than 30 days). Backups and records required for legal compliance may persist longer.</p>
+
+<h2>6. Your Rights</h2>
+<ul>
+  <li>Access and export your personal data;</li>
+  <li>Correct inaccurate information;</li>
+  <li>Delete your account and conversation history (Settings → Account → Delete Account in the App);</li>
+  <li>Revoke previously granted permissions (microphone, notifications) via iOS Settings;</li>
+  <li>Object to or complain about our data processing.</li>
+</ul>
+<p>To exercise these rights or for any questions about this policy, please contact us via GitHub issue: <a href="https://github.com/iosliupeng/lunio-legal/issues" target="_blank" rel="noopener">https://github.com/iosliupeng/lunio-legal/issues</a></p>
+
+<h2>7. Children's Privacy</h2>
+<p>The App is intended for users aged 17 and above. We do not knowingly collect personal information from children under 13. If we become aware of such collection, we will delete the data promptly.</p>
+
+<h2>8. International Data Transfers</h2>
+<p>Because our third-party providers (Apple, Supabase, AI providers) may be located outside your jurisdiction, your information may be transferred across regions when processed. We will take reasonable measures consistent with applicable laws to protect that information.</p>
+
+<h2>9. AI-Generated Content Disclaimer</h2>
+<p>Character replies in the App are generated by AI models. AI output may be inaccurate, incomplete, or factually wrong. The App provides emotional companionship and <strong>does not constitute and is not a substitute for professional mental-health counseling, medical diagnosis, or treatment</strong>. If you are in serious distress or in crisis, please contact a local mental-health hotline or seek professional help immediately.</p>
+
+<h2>10. Changes to this Policy</h2>
+<p>We may update this Policy as laws or services evolve. Material changes will be communicated via in-App notice or other prominent means. Continued use of the App after such changes constitutes acceptance of the updated Policy.</p>
+
+</body>
+</html>
